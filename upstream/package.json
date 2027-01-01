@@ -11,6 +11,6 @@
     "nhsuk-frontend": "10.7.2"
   },
   "devDependencies": {
-    "nunjucks": "^3.2.4"
+    "nunjucks": "^3.2.5"
   }
 }
